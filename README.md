@@ -1,0 +1,1 @@
+# Digital Rights Toolkit\n\nDigital Rights Toolkit - Evidence-based systemic critique.\n\nKeywords: digital, rights, toolkit\n\nView full investigation: https://ai-labor-truth.manus.space
